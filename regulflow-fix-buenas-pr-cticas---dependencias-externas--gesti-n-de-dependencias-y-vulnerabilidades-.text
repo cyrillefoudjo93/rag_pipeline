@@ -1,0 +1,14 @@
+
+// ──────────────────────────────────────────────────────────
+// RegulFlow — EU AI Act Compliance Fix (Buenas Prácticas - Dependencias Externas (Gestión de Dependencias y Vulnerabilidades))
+// Issue: No hay pinning estricto de versiones ni auditoría de vulnerabilidades en requirements.txt.
+// Suggestion: Actualizar requirements.txt con versiones exactas y comentarios de compatibilidad.
+// ──────────────────────────────────────────────────────────
+PyMuPDF==1.24.11
+sentence-transformers==3.2.0
+faiss-cpu==1.9.0
+transformers==4.45.2
+torch==2.5.0+cpu
+numpy==2.1.2
+sentencepiece==0.2.0
+protobuf==4.25.0
