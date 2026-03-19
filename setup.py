@@ -6,6 +6,9 @@ setup(
     packages=find_packages(),
     install_requires=[
         'PyMuPDF',
+        'pikepdf>=6.0.0',
+        'python-magic>=0.4.27',
+        'jsonschema>=4.17.0',
         'sentence-transformers',
         'faiss-cpu',
         'transformers',
